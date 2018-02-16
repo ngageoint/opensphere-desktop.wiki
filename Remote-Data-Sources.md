@@ -5,4 +5,4 @@ The data registry acts as an intermediary buffer for remote systems, providing a
 
 Depending on how the query was submitted to the the registry, the results can be returned directly to the caller, or ignored by the caller. The caller may ignore the results if they are to be displayed directly on the map, as there are already data registry listeners configured to react to data in the registry that should be displayed on the map. For data points that do not implement `io.opensphere.core.geometry.Geometry` (which is required for map display), an instance of `io.opensphere.core.api.Transformer` is used to transform from a source type to a Geometry instance. 
 
-![Remote Data Source Interaction](images/DataSourceInteraction.png "Notional Data Source Interaction")
+![Remote Data Source Interaction](https://github.com/ngageoint/opensphere-desktop/blob/snapshot_5.2.3/src/site/resources/images/DataSourceInteraction.png "Notional Data Source Interaction")
