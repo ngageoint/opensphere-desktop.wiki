@@ -2,7 +2,7 @@ High Level Architecture
 -----------------------
 OpenSphere Desktop is built as a standalone application using the Java language. At the heart of the application is a rendering engine, written in OpenGL, which is wrapped and exposed using the Java OpenGL (JOGL) libraries. Built atop these libraries is the Core, in which the user interface, data registry and related functionality are implemented. Wrapped around the Core is the Mantle, in which Data Types and Data Groups are implemented, along with cross-application IPC and eventing. Beyond the Core and the Mantle, application functionality is implemented using plugins, each of which are outlined as separate projects on this page.
 
-![High Level Architecture](images/BasicArchitecture.png "Basic Architecture") 
+![High Level Architecture](https://github.com/ngageoint/opensphere-desktop/blob/snapshot_5.2.3/src/site/resources/images/BasicArchitecture.png "Basic Architecture") 
 
 Concepts and Details
 --------------------
@@ -65,4 +65,4 @@ An envoy is a component that retrieves data and creates models to represent them
 
 ## Detailed Architecture:
 
-![Detailed Architecture](images/ArchitectureDetail.png "Detailed Architecture") 
+![Detailed Architecture](https://github.com/ngageoint/opensphere-desktop/blob/snapshot_5.2.3/src/site/resources/images/ArchitectureDetail.png "Detailed Architecture") 
