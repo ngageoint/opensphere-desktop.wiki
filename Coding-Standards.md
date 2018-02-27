@@ -12,6 +12,16 @@ Import the Java code template:
 1. Window->Preferences, Java->Code Style->Code Templates
 2. Click import and select core/eclipse/codetemplates.xml
 
+Import the preferences:
+
+1. File->Import, General->Preferences, Next
+2. Click Browse and select core/eclipse/preferences.epf
+
+Import the code preferences:
+
+1. File->Import, General->Preferences, Next
+2. Click Browse and select core/eclipse/codepreferences.epf
+
 ### Coding Format
 
 The OpenSphere Desktop code format is provided as a pre-configured template for use with Eclipse. To import the template into Eclipse:
